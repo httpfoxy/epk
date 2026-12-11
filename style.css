@@ -719,59 +719,42 @@ html, body {
 
 .performance-button {
   position: absolute;
-  left: 50%;
   transform: translateX(-50%);
   z-index: 20;
 
-  display: inline-block;
-  padding: 10px 26px;
-
-  background: linear-gradient(
-    145deg,
-    #ffffff 0%,
-    #e8f6ff 45%,
-    #bfe6ff 100%
-  );
+  padding: 6px 17px;
+  font-family: 'Syne', sans-serif;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
 
   color: #18324d;
-  border: 1px solid rgba(255,255,255,0.95);
+  background: linear-gradient(145deg, #ffffff, #bfe6ff);
+  border: 1px solid white;
   border-radius: 999px;
-
-  font-family: 'Syne', sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 2px;
 
   text-decoration: none;
   text-align: center;
+  white-space: nowrap;
 
   box-shadow:
-    0 3px 0 #8fc5ed,
-    0 6px 14px rgba(65,130,180,0.2),
-    inset 0 2px 5px rgba(255,255,255,0.9);
+    0 2px 0 #8fc5ed,
+    0 4px 10px rgba(65,130,180,0.2),
+    inset 0 2px 4px rgba(255,255,255,0.9);
 
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .performance-button:hover {
-  background: linear-gradient(
-    145deg,
-    #ffffff,
-    #d8efff,
-    #a8d8ff
-  );
-
-  transform: translateX(-50%) scale(1.08);
-  box-shadow:
-    0 4px 0 #8fc5ed,
-    0 8px 20px rgba(65,130,180,0.3),
-    inset 0 2px 5px rgba(255,255,255,1);
+  transform: translateX(-50%) scale(1.06);
 }
 
 .tickets-button {
-  top: 57%;
+  top: 68%;
+  left: 54%;
 }
 
 .rsvp-button {
-  top: 87%;
+  top: 91%;
+  left: 45%;
 }
